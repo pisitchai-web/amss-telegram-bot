@@ -1,8 +1,8 @@
 const puppeteer = require('puppeteer');
 const fetch = require('node-fetch');
 
-const TELEGRAM_TOKEN = "ใส่_TOKEN_ตรงนี้";
-const CHAT_ID = "ใส่_CHAT_ID_ตรงนี้";
+const TELEGRAM_TOKEN = "8289231832:AAEWX7LWXCgvHNvOgAb3GxdSFdmP6H-LHdE";
+const CHAT_ID = "-4952171774";
 
 let lastId = "";
 
